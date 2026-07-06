@@ -1,0 +1,17 @@
+# secrets — never commit
+.env
+
+# runtime artifacts
+output/
+input/
+.venv/
+
+# real PII sample — do not publish
+samples/*.docx
+
+# macOS
+.DS_Store
+
+# python
+__pycache__/
+*.pyc

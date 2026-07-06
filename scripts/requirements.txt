@@ -1,0 +1,7 @@
+python-dotenv>=1.0
+python-docx>=1.1
+oss2>=2.18
+alibabacloud-tingwu20230930>=1.0
+alibabacloud-tea-openapi>=0.3
+openai>=1.30
+requests>=2.31
